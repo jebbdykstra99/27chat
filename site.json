@@ -29,7 +29,9 @@
       "#6e5a42"
     ],
     "gold": "#8c6d3c",
-    "delay": "#8c6d3c"
+    "delay": "#8c6d3c",
+    "accentLight": "#7c5d2c",
+    "accentDark": "#b99967"
   },
   "trends": [
     {
