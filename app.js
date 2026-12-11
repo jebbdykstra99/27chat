@@ -908,3 +908,22 @@
   applyRoute();
   syncHamburgerAria();
 })();
+
+// WCAG list structure (Dec 11, 2026): the shared shell renders nest group labels ("The 27s", "The work") as
+// <li role="presentation"> inside the #nav-nests-items <ul>, and a list may only hold list items. Keep them as
+// plain <li> labels; watch the sidebar because the shell re-renders the nest list after sign-in and data loads.
+(function () {
+  function fixNestGroups() {
+    var groups = document.querySelectorAll('#nav-nests-items > li.nav-nest-group[role="presentation"]');
+    for (var i = 0; i < groups.length; i++) groups[i].removeAttribute('role');
+  }
+  function start() {
+    fixNestGroups();
+    var side = document.getElementById('sidebar') || document.body;
+    if (side && window.MutationObserver) {
+      new MutationObserver(fixNestGroups).observe(side, { childList: true, subtree: true, attributes: true, attributeFilter: ['role'] });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
