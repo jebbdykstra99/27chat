@@ -247,7 +247,7 @@
     { tag: 'Listening', headline: 'Without You', snippet: 'Pete Ham melody, Badfinger chorus that opens like a window. The song keeps doing the work.', meta: 'Power pop' },
     { tag: 'On the wall', headline: 'Crowns and text as paint', snippet: 'Jean-Michel Basquiat: crowns, lists, oilstick. The canvas is still talking.', meta: 'Paintings' },
     { tag: 'On the page', headline: 'The Soldier', snippet: 'Rupert Brooke sonnet. Some corner of a foreign field. The poem is the monument.', meta: 'Poem' },
-    { tag: 'Listening', headline: 'History Lesson — Part II', snippet: 'D. Boon guitar as a sentence. Minutemen double-time that still swings. Our band could be your life.', meta: 'Punk' },
+    { tag: 'Listening', headline: 'History Lesson, Part II', snippet: 'D. Boon guitar as a sentence. Minutemen double-time that still swings. Our band could be your life.', meta: 'Punk' },
     { tag: 'Listening', headline: 'Replay', snippet: 'Kim Jong-hyun writing for SHINee. Falsetto that holds a whole room. The song is the conversation.', meta: 'K-pop writing' }
   ];
 
@@ -260,12 +260,12 @@
     { tag: 'Work', title: 'On the Road Again', snippet: 'Alan Blind Owl Wilson, Canned Heat. Harmonica that sits in front of the beat.' },
     { tag: 'Work', title: 'Without You', snippet: 'Pete Ham, Badfinger. A chorus that other singers borrowed because the melody already knew.' },
     { tag: 'Work', title: 'I Am the Cosmos / Thirteen', snippet: 'Chris Bell, Big Star. Power pop with a private sky. Memphis still in the guitar.' },
-    { tag: 'Work', title: 'History Lesson — Part II', snippet: 'D. Boon, Minutemen. Punk that talks. Guitar as a complete sentence.' },
+    { tag: 'Work', title: 'History Lesson, Part II', snippet: 'D. Boon, Minutemen. Punk that talks. Guitar as a complete sentence.' },
     { tag: 'Work', title: 'Crowns (untitled)', snippet: 'Jean-Michel Basquiat paintings. Text, anatomy, a crown in the corner. On the wall, not in a myth.' },
     { tag: 'Work', title: 'Nevermind / Lithium', snippet: 'Kurt Cobain, Nirvana. Quiet-loud as architecture. The tape still has air in it.' },
     { tag: 'Work', title: 'Live Through This (bass)', snippet: 'Kristen Pfaff, Hole. The low end that holds the songs upright.' },
     { tag: 'Work', title: 'Back to Black', snippet: 'Amy Winehouse. Strings, backbeat, a voice that writes its own room.' },
-    { tag: 'Work', title: 'The Soldier', snippet: 'Rupert Brooke. The 1914 sonnet. If I should die, think only this of me — the line is the work.' },
+    { tag: 'Work', title: 'The Soldier', snippet: 'Rupert Brooke. The 1914 sonnet. If I should die, think only this of me, the line is the work.' },
     { tag: 'Work', title: 'Star Trek / Like Crazy', snippet: 'Anton Yelchin as Chekov, and the indie close-up. The take is still on the reel.' },
     { tag: 'Work', title: 'Tenement Yard', snippet: 'Jacob Miller, Inner Circle. Reggae that walks. Kingston in the phrasing.' },
     { tag: 'Work', title: 'Replay / SHINee', snippet: 'Kim Jong-hyun. Writing, falsetto, a pop song that still arrives like a letter.' }
@@ -304,7 +304,7 @@
     { id: 'p9', name: 'Blind Owl', handle: 'blindowl', text: 'Alan Blind Owl Wilson, Canned Heat. On the Road Again. Harmonica that sits in front of the beat. Going Up the Country still walks. Dummy listen only.', hours: 9, likes: 388, replies: 61, followed: true, snippet: { handle: 'vinylnight', text: 'That harp tone is a whole weather system.' } },
     { id: 'p10', name: 'Without You', handle: 'withoutyou', text: 'Pete Ham, Badfinger. Without You. The chorus opens like a window. Other singers borrowed it because the melody already knew. Honor the writer.', hours: 11, likes: 131, replies: 18, followed: true },
     { id: 'p11', name: 'Big Star Thirteen', handle: 'bigstarthirteen', text: 'Chris Bell, Big Star. Thirteen is a private sky over Memphis power pop. I Am the Cosmos is the other weather. The guitar still has air in it.', hours: 13, likes: 298, replies: 49, followed: true },
-    { id: 'p12', name: 'We Jam Econo', handle: 'wejam', text: 'D. Boon, Minutemen. History Lesson Part II. Guitar as a complete sentence. Double-time that still swings. Our band could be your life — that line is the work.', hours: 15, likes: 220, replies: 34, followed: false, snippet: { handle: 'minutemen', text: 'We jam econo is a method, not a merch line.' } },
+    { id: 'p12', name: 'We Jam Econo', handle: 'wejam', text: 'D. Boon, Minutemen. History Lesson Part II. Guitar as a complete sentence. Double-time that still swings. Our band could be your life, that line is the work.', hours: 15, likes: 220, replies: 34, followed: false, snippet: { handle: 'minutemen', text: 'We jam econo is a method, not a merch line.' } },
     { id: 'p13', name: 'Crown Paint', handle: 'crownpaint', text: 'Jean-Michel Basquiat. Crowns, lists, oilstick, anatomy. Paintings that still talk from the wall. Text as paint. Dummy gallery chatter. Honor the canvas.', hours: 16, likes: 97, replies: 11, followed: true },
     { id: 'p14', name: 'Nevermind Tape', handle: 'nevermindtape', text: 'Kurt Cobain, Nirvana. Nevermind. Lithium quiet-loud as architecture. The tape still has room in it. Dummy take on a real song, not a myth about a person.', hours: 18, likes: 176, replies: 29, followed: false },
     { id: 'p15', name: 'Bass Lines', handle: 'basslines', text: 'Kristen Pfaff, Hole. The bass on Live Through This holds the songs upright. Listen to the low end before you talk about the chorus. Dummy feed. Real part.', hours: 20, likes: 109, replies: 21, followed: true },
@@ -524,7 +524,7 @@
     if (!el) return;
     var posts = sliceFeed(allPosts(), currentTab);
     if (!posts.length) {
-      el.innerHTML = '<div class="post-empty">No posts in this ranking yet. Following / Hot / New are different slices of the same memorial feed — dress rehearsal only.</div>';
+      el.innerHTML = '<div class="post-empty">No posts in this ranking yet. Following / Hot / New are different slices of the same memorial feed, dress rehearsal only.</div>';
       return;
     }
     el.innerHTML = posts.map(renderPost).join('');
@@ -856,7 +856,7 @@
   });
   function stubSubmit(errId) {
     const err = document.getElementById(errId);
-    err.textContent = 'Dress rehearsal — no live auth. Continuing as guest.';
+    err.textContent = 'Dress rehearsal, no live auth. Continuing as guest.';
     err.classList.add('show');
     setTimeout(function () { stubSignIn('Guest', 'guest27'); }, 500);
   }
@@ -864,7 +864,7 @@
   document.getElementById('cv-reg-btn').addEventListener('click', function () {
     const name = (document.getElementById('cv-reg-name').value || '').trim() || 'Guest';
     const err = document.getElementById('cv-reg-err');
-    err.textContent = 'Dress rehearsal — no live auth. Local guest only.';
+    err.textContent = 'Dress rehearsal, no live auth. Local guest only.';
     err.classList.add('show');
     setTimeout(function () { stubSignIn(name, name.replace(/\s+/g, '').slice(0, 12)); }, 500);
   });
